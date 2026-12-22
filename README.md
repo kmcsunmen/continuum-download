@@ -1,6 +1,6 @@
-# Continuum 다운로드
+# 데이피스 다운로드
 
-시간 활용 앱 **Continuum** 안드로이드 설치 파일이에요.
+시간 활용 앱 **데이피스** 안드로이드 설치 파일이에요.
 
 👉 **[continuum.apk 받기](https://github.com/kmcsunmen/continuum-download/raw/main/continuum.apk)**
 
